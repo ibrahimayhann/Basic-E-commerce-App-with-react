@@ -1,0 +1,123 @@
+.imagedetails {
+    width: 300px;
+    height: 350px;
+}
+
+.product-container {
+    max-width: 370px;
+    height: auto;
+    background: #fff;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(29, 28, 28, 0.06);
+    padding: 20px;
+    margin: auto;
+
+}
+
+
+
+.size-btn {
+    padding: 6px 12px;
+    margin: auto;
+    font-size: 30px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    border: none;
+
+}
+
+.size-btn-margin {
+    margin: 4px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background-color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.size-btn-margin:hover {
+    background-color: #f3f4f6;
+}
+
+.size-btn-margin:active {
+    background-color: #1a47a1;
+    transform: scale(0.96);
+}
+
+
+
+
+.size-btn-margin.active {
+    background-color: #1a47a1 !important;
+    color: white !important;
+    border-color: #1a47a1 !important;
+    transform: scale(1.05);
+}
+
+.muted-small {
+    font-size: 14px;
+    /* biraz küçük */
+    color: #6b7280;
+    /* soluk gri */
+    line-height: 1.5;
+}
+
+.btn-basket {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+    width: 73%;
+    margin: 15px auto;
+
+}
+
+.btn-addbasket {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.btn-addbasket:hover {
+    background-color: #222;
+    transform: scale(1.03);
+}
+
+.btn-addbasket:active {
+    transform: scale(0.96);
+    opacity: 0.85;
+}
+
+.btn-addbasket:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-addfavori {
+    background-color: #641010;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.btn-addfavori:hover {
+    background-color: #7a1515;
+    transform: scale(1.03);
+}
+
+.btn-addfavori:active {
+    transform: scale(0.96);
+    opacity: 0.85;
+}

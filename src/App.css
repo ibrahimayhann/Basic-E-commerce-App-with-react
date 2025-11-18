@@ -1,0 +1,70 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.flex-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 200px;
+    height: 360px;
+
+    border-radius: 10px;
+
+
+    box-shadow: 1px 4px 3px lightgray;
+}
+
+.card:hover {
+    box-shadow: 1px 4px 10px gray;
+    transform: scale(1.02);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.image {
+
+    width: 155px;
+    height: 180px;
+}
+
+.drawer {
+    width: 400px;
+    padding: 20px;
+
+}
+
+.flex-row-basket {
+    display: flex;
+    flex-direction: row;
+}
+
+.basket-title {
+    max-width: 370px;
+    margin: 15px;
+}
+
+.incdec {
+    font-weight: 600;
+}
+
+.drawerWrap {
+    width: 550px;
+    /* Drawer içini tam doldurur */
+    display: flex;
+    /* Dikey hizalama için flex */
+    flex-direction: column;
+    /* Üst → Orta → Alt düzen */
+}
